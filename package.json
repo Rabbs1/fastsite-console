@@ -27,6 +27,24 @@
     "not op_mini all"
   ],
   "devDependencies": {
-    "netlify-cli": "^3.38.10"
+    "netlify-cli": "^27.29.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "netlify-cli": {
+      "cross-spawn": "7.1.2",
+      "npm-run-all": {
+        "cross-spawn": "7.1.2"
+      },
+      "password-prompt": {
+        "cross-spawn": "7.1.2"
+      },
+      "qqjs": {
+        "cross-spawn": "7.1.2"
+      },
+      "windows-release": {
+        "cross-spawn": "7.1.2"
+      }
+    }
   }
 }
